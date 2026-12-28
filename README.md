@@ -53,3 +53,7 @@ If a test or security check fails, the change stops there.
 ## Run it yourself
 
 Follow the [setup guide](SETUP.md).
+
+## Screenshots
+
+See the [project screenshots](SCREENSHOTS.md).
